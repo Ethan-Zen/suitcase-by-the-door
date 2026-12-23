@@ -1,0 +1,11 @@
+{
+  "name": "suitcase-by-the-door",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One 102-character line from a suitcase left by the door after the trip, for make.fun's judged-artifact bounty",
+  "license": "MIT",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
